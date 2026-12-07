@@ -1,0 +1,8 @@
+MILO FORMULA - AI animation recipe.
+CHARACTER LOCK: Milo, small orange tabby, big green eyes, blue knitted scarf. Seed 42 fixed; same ref image opens each scene; copy it verbatim.
+TEMPLATE: '[STYLE] [SHEET] [ACTION] [SETTING] [MOTION]'; STYLE: Pixar-style 3D, warm light; MOTION: slow, smooth.
+CHAIN: Midjourney stills (seed 42) -> Runway Gen-3 image-to-video, 5s clips -> ElevenLabs 'milo-warm' -> CapCut, -14 LUFS.
+SOUND LOCK: one voice per character; rain loop -18dB; piano 72bpm, same track; Milo's meow = same voice, same pitch.
+QUALITY LOCK: 9:16, 1080x1920, 24fps, same style string every prompt, motion 0.3, no in-clip cuts.
+SCENES: S1 Milo walks in gentle rain, lantern unlit. S2 lantern lights warm gold, rain turns to sparkles, piano enters. S3 Milo shares light with friends under one umbrella, meow, piano swell.
+CARRY-OVER: last frame of each clip = first frame of the next; re-check sheet, seed, voice; if a frame drifts, regenerate at seed 42, never change the sheet.
